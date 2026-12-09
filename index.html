@@ -24,7 +24,8 @@
   nav a{white-space:nowrap;font-size:15px}
   .layout{max-width:1040px;margin:0 auto;padding:32px 16px;display:grid;grid-template-columns:240px 1fr;gap:48px}
   aside{position:sticky;top:76px;align-self:start}
-  .avatar{width:160px;height:160px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 1rem; border: 3px solid #e5e7eb;}
+    .avatar{width:120px;height:120px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;margin-bottom:14px}
   aside h2{margin:0;font-size:22px} aside p{margin:6px 0;color:var(--muted);font-size:14px}
   aside ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px} aside li{margin:6px 0}
   main section{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
@@ -77,11 +78,7 @@
 <div class="layout" id="top">
   <!-- 1. Photo + short profile (sidebar, like Minimal Mistakes) -->
   <aside>
-    <img
-      src="images/profile.jpeg"
-      alt="Aisha Zhumabayeva"
-      class="avatar-img"
-      />
+    <div class="avatar" aria-hidden="true">AZ</div>
     <div>
       <h2>Aisha Zhumabayeva</h2>
       <p>BASc (FinTech)<br>The University of Hong Kong, 2027</p>
